@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<style id="critical-css">
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,sans-serif;background:#0B1D3A;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:2rem 1rem;}
+</style>
+  <meta charset="UTF-8">
+  <title>E-Mail bestätigen — KreditProfi Deutschland</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Bestätigen Sie Ihre E-Mail-Adresse, um Ihr KreditProfi-Konto zu aktivieren.">
+  <link rel="canonical" href="https://kreditprofi-deutschland.onrender.com/verify-email.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="E-Mail bestätigen — KreditProfi Deutschland">
+  <meta property="og:description" content="Bestätigen Sie Ihre E-Mail-Adresse, um Ihr KreditProfi-Konto zu aktivieren.">
+  <meta property="og:url" content="https://kreditprofi-deutschland.onrender.com/verify-email.html">
+  <meta property="og:site_name" content="KreditProfi Deutschland">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1200&h=630&fit=crop&q=80&fm=jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="E-Mail bestätigen — KreditProfi Deutschland">
+  <meta name="twitter:description" content="Bestätigen Sie Ihre E-Mail-Adresse, um Ihr KreditProfi-Konto zu aktivieren.">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1200&h=630&fit=crop&q=80&fm=jpg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>E-Mail bestätigen — KreditProfi Deutschland</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <meta name="theme-color" content="#D4A843">
+  <style>
+    :root {
+      --dark:#0B1D3A; --accent:#1E3A8A; --gold:#D4A843; --gold-d:#B8922F;
+      --light:#F0F4F8; --error:#ef4444; --success:#22c55e;
+    }
+    body {
+      background:
+        radial-gradient(ellipse 70% 60% at 20% 30%,rgba(30,58,138,.4) 0%,transparent 60%),
+        radial-gradient(ellipse 60% 80% at 80% 70%,rgba(212,168,67,.08) 0%,transparent 60%),
+        var(--dark);
+    }
+    .card {
+      background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);
+      border-radius:20px;padding:3rem 2.5rem;width:100%;max-width:440px;
+      text-align:center;backdrop-filter:blur(12px);
+    }
+    .logo { display:flex;align-items:center;gap:12px;margin-bottom:2.5rem;text-decoration:none;justify-content:center; }
+    .logo-icon { width:44px;height:44px;background:linear-gradient(135deg,var(--gold),var(--gold-d));border-radius:11px;display:flex;align-items:center;justify-content:center;font-size:20px; }
+    .logo-name  { font-size:1.2rem;font-weight:700;color:white; }
+    .logo-sub   { font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);display:block; }
+
+    /* États */
+    .state { display:none; }
+    .state.active { display:block; }
+
+    .big-icon { font-size:64px;margin-bottom:1.25rem;line-height:1; }
+    h1 { color:white;font-size:1.5rem;font-weight:700;margin-bottom:.75rem; }
+    p  { color:rgba(240,244,248,.65);line-height:1.7;font-size:.9rem; }
+
+    /* Spinner */
+    .spinner-wrap { display:flex;justify-content:center;margin-bottom:1.5rem; }
+    .spinner {
+      width:56px;height:56px;
+      border:3px solid rgba(255,255,255,.1);border-top-color:var(--gold);
+      border-radius:50%;animation:spin .9s linear infinite;
+    }
+    @keyframes spin { to{transform:rotate(360deg)} }
+
+    /* Boutons */
+    .btn {
+      display:inline-flex;align-items:center;justify-content:center;gap:8px;
+      padding:13px 28px;border-radius:10px;font-size:.95rem;font-weight:700;
+      font-family:inherit;cursor:pointer;text-decoration:none;border:none;
+      transition:transform .2s,box-shadow .2s;margin-top:1.5rem;width:100%;
+    }
+    .btn-primary { background:linear-gradient(135deg,var(--gold),var(--gold-d));color:var(--dark);box-shadow:0 4px 20px rgba(212,168,67,.3); }
+    .btn-primary:hover { transform:translateY(-1px);box-shadow:0 6px 28px rgba(212,168,67,.45); }
+    .btn-outline { background:rgba(255,255,255,.06);color:white;border:1px solid rgba(255,255,255,.15); }
+    .btn-outline:hover { background:rgba(255,255,255,.1); }
+
+    /* Alerte */
+    .alert { border-radius:10px;padding:14px 16px;font-size:.85rem;line-height:1.5;margin-top:1rem;text-align:left; }
+    .alert-success { background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.25);color:#86efac; }
+    .alert-error   { background:rgba(239,68,68,.12);border:1px solid rgba(239,68,68,.25);color:#fca5a5; }
+    .alert-info    { background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.25);color:#93c5fd; }
+
+    /* Étapes visuelles */
+    .steps { display:flex;flex-direction:column;gap:10px;margin:1.5rem 0;text-align:left; }
+    .step-row { display:flex;align-items:center;gap:12px;font-size:.875rem; }
+    .step-dot { width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0; }
+    .step-dot.done    { background:rgba(34,197,94,.2);color:#22c55e;border:1px solid rgba(34,197,94,.3); }
+    .step-dot.pending { background:rgba(255,255,255,.06);color:rgba(255,255,255,.4);border:1px solid rgba(255,255,255,.1); }
+    .step-text.done    { color:rgba(240,244,248,.6);text-decoration:line-through; }
+    .step-text.pending { color:white;font-weight:600; }
+
+    /* Resend form */
+    .resend-area { margin-top:1.75rem; }
+    .resend-area input {
+      width:100%;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);
+      border-radius:10px;padding:13px 16px;color:white;font-size:.9rem;font-family:inherit;
+      outline:none;transition:border-color .2s;
+    }
+    .resend-area input:focus { border-color:var(--gold); }
+    .resend-area input::placeholder { color:rgba(255,255,255,.35); }
+
+    @media(max-width:480px){ .card{padding:2rem 1.5rem;} }
+  </style>
+</head>
+<body>
+<div class="card">
+
+  <!-- Logo -->
+  <a href="/" class="logo">
+    <div class="logo-icon">🏦</div>
+    <div style="text-align:left;">
+      <span class="logo-name">KreditProfi</span>
+      <span class="logo-sub">Deutschland</span>
+    </div>
+  </a>
+
+  <!-- ÉTAT : Vérification en cours -->
+  <div class="state active" id="st-checking">
+    <div class="spinner-wrap"><div class="spinner"></div></div>
+    <h1>Link wird geprüft …</h1>
+    <p>Bitte warten Sie einen Moment.</p>
+  </div>
+
+  <!-- ÉTAT : Succès -->
+  <div class="state" id="st-success">
+    <div class="big-icon">🎉</div>
+    <h1>E-Mail bestätigt!</h1>
+    <p>Ihre E-Mail-Adresse wurde erfolgreich bestätigt.<br>Willkommen bei KreditProfi Deutschland!</p>
+
+    <div class="steps">
+      <div class="step-row"><div class="step-dot done">✓</div><span class="step-text done">Konto erstellt</span></div>
+      <div class="step-row"><div class="step-dot done">✓</div><span class="step-text done">E-Mail bestätigt</span></div>
+      <div class="step-row"><div class="step-dot pending">3</div><span class="step-text pending">Kreditantrag stellen — nur 5 Min.</span></div>
+    </div>
+
+    <div class="alert alert-success">✅ Sie werden in <strong id="countdown">3</strong> Sekunden weitergeleitet …</div>
+
+    <a href="beantragen.html" class="btn btn-primary">🚀 Jetzt Antrag stellen</a>
+    <a href="mein-konto.html" class="btn btn-outline">Mein Konto anzeigen</a>
+  </div>
+
+  <!-- ÉTAT : Lien expiré -->
+  <div class="state" id="st-expired">
+    <div class="big-icon">⏱️</div>
+    <h1>Link abgelaufen</h1>
+    <p>Dieser Bestätigungslink ist abgelaufen (gültig für 24 Stunden).<br>Wir senden Ihnen einen neuen Link.</p>
+
+    <div class="resend-area">
+      <input type="email" id="resend-email" placeholder="Ihre E-Mail-Adresse" autocomplete="email">
+      <button class="btn btn-primary" onclick="resendVerification()" id="resend-btn">📧 Neuen Link senden</button>
+    </div>
+    <div id="resend-msg"></div>
+  </div>
+
+  <!-- ÉTAT : Lien invalide -->
+  <div class="state" id="st-invalid">
+    <div class="big-icon">🔗</div>
+    <h1>Link ungültig</h1>
+    <p>Dieser Link ist ungültig oder wurde bereits verwendet.<br>Falls Sie sich kürzlich registriert haben, fordern Sie einen neuen Link an.</p>
+
+    <div class="resend-area">
+      <input type="email" id="resend-email-inv" placeholder="Ihre E-Mail-Adresse" autocomplete="email">
+      <button class="btn btn-primary" onclick="resendVerification('inv')" id="resend-btn-inv">📧 Neuen Link senden</button>
+    </div>
+    <div id="resend-msg-inv"></div>
+    <a href="login.html" class="btn btn-outline">← Zur Anmeldung</a>
+  </div>
+
+  <!-- ÉTAT : Déjà vérifié -->
+  <div class="state" id="st-already">
+    <div class="big-icon">✅</div>
+    <h1>Bereits bestätigt</h1>
+    <p>Ihre E-Mail-Adresse ist bereits bestätigt.<br>Sie können sich direkt anmelden.</p>
+    <a href="mein-konto.html" class="btn btn-primary">→ Mein Konto</a>
+  </div>
+
+  <!-- ÉTAT : Erreur serveur -->
+  <div class="state" id="st-error">
+    <div class="big-icon">⚠️</div>
+    <h1>Fehler</h1>
+    <p>Ein Serverfehler ist aufgetreten. Bitte versuchen Sie es erneut.</p>
+    <button class="btn btn-primary" onclick="location.reload()">↺ Erneut versuchen</button>
+    <a href="login.html" class="btn btn-outline">← Zur Anmeldung</a>
+  </div>
+
+</div>
+
+<script src="assets/js/config.js"></script>
+<script>
+'use strict';
+
+const API = (window.KP_CONFIG?.API_BASE) || (window.KP?.API_BASE_URL) || '/api';
+
+function showState(id) {
+  document.querySelectorAll('.state').forEach(s => s.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+
+function showMsg(elId, text, type) {
+  const el = document.getElementById(elId);
+  if (!el) return;
+  el.className = `alert alert-${type}`;
+  el.textContent = text;
+  el.style.display = 'block';
+  el.style.marginTop = '1rem';
+}
+
+// ── Récupérer le token depuis l'URL ───────────────────────────
+const params = new URLSearchParams(window.location.search);
+const token  = params.get('token');
+const resend = params.get('resend');
+
+// ── Vérifier le token ──────────────────────────────────────────
+async function verifyEmail() {
+  // Arrivée depuis login.html : email non vérifié, pas encore de token
+  if (resend === 'true' && !token) {
+    showState('st-expired');
+    const user = JSON.parse(localStorage.getItem(window.KP?.USER_KEY || 'kreditprofi_user') || '{}');
+    const emailInput = document.getElementById('resend-email');
+    if (emailInput && user?.email) emailInput.value = user.email;
+    return;
+  }
+
+  if (!token || token.length !== 64) {
+    showState('st-invalid');
+    return;
+  }
+
+  try {
+    const res  = await fetch(`${API}/auth/verify-email?token=${encodeURIComponent(token)}`);
+    const data = await res.json();
+
+    if (data.success) {
+      // Stocker le JWT
+      if (data.token) {
+        localStorage.setItem(window.KP?.JWT_KEY || 'kreditprofi_token', data.token);
+        if (data.user) localStorage.setItem(window.KP?.USER_KEY || 'kreditprofi_user', JSON.stringify(data.user));
+      }
+      showState('st-success');
+      startCountdown();
+      return;
+    }
+
+    if (data.expired) {
+      showState('st-expired');
+    } else {
+      showState('st-invalid');
+    }
+
+  } catch {
+    showState('st-error');
+  }
+}
+
+// ── Countdown et redirection ───────────────────────────────────
+function startCountdown() {
+  let n = 3;
+  const el = document.getElementById('countdown');
+  const iv = setInterval(() => {
+    n--;
+    if (el) el.textContent = n;
+    if (n <= 0) {
+      clearInterval(iv);
+      // Vérifier si données wizard en attente
+const wizardBackup = sessionStorage.getItem('wizard_data_backup');
+const dest = wizardBackup ? 'beantragen.html?verified=true' : 'beantragen.html';
+window.location.href = dest;
+    }
+  }, 1000);
+}
+
+// ── Renvoyer l'email de vérification ──────────────────────────
+async function resendVerification(suffix = '') {
+  const emailInput = document.getElementById(`resend-email${suffix ? '-' + suffix : ''}`);
+  const btn        = document.getElementById(`resend-btn${suffix ? '-' + suffix : ''}`);
+  const msgEl      = `resend-msg${suffix ? '-' + suffix : ''}`;
+
+  const email = emailInput?.value?.trim();
+  if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    showMsg(msgEl, 'Bitte geben Sie eine gültige E-Mail-Adresse ein.', 'error');
+    return;
+  }
+
+  btn.disabled    = true;
+  btn.textContent = 'Wird gesendet …';
+
+  try {
+    const res  = await fetch(`${API}/auth/resend-verification`, {
+      method:  'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body:    JSON.stringify({ email })
+    });
+    const data = await res.json();
+    showMsg(msgEl, data.message || 'E-Mail gesendet.', 'success');
+    btn.textContent = '✅ Gesendet';
+  } catch {
+    showMsg(msgEl, 'Netzwerkfehler. Bitte versuchen Sie es erneut.', 'error');
+    btn.disabled    = false;
+    btn.textContent = '📧 Neuen Link senden';
+  }
+}
+
+// Démarrer à l'ouverture de la page
+document.addEventListener('DOMContentLoaded', verifyEmail);
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(() => {});
+  });
+}
+</script>
+</body>
+</html>

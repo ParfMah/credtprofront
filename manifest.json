@@ -1,0 +1,56 @@
+{
+  "name": "KreditProfi Deutschland",
+  "short_name": "KreditProfi",
+  "description": "Günstige Kredite ab 1,99% online beantragen — BaFin-reguliert, über 50.000 Kunden",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0B1D3A",
+  "theme_color": "#D4A843",
+  "lang": "de",
+  "dir": "ltr",
+  "categories": ["finance", "business"],
+
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+
+  "shortcuts": [
+    {
+      "name": "Kreditrechner",
+      "short_name": "Rechner",
+      "description": "Monatliche Rate sofort berechnen",
+      "url": "/simulation.html",
+      "icons": [{ "src": "favicon.svg", "sizes": "any" }]
+    },
+    {
+      "name": "Kredit beantragen",
+      "short_name": "Beantragen",
+      "description": "Kreditantrag in 5 Minuten stellen",
+      "url": "/beantragen.html",
+      "icons": [{ "src": "favicon.svg", "sizes": "any" }]
+    },
+    {
+      "name": "Mein Konto",
+      "short_name": "Konto",
+      "description": "Antragsstatus einsehen",
+      "url": "/login.html",
+      "icons": [{ "src": "favicon.svg", "sizes": "any" }]
+    }
+  ],
+
+  "related_applications": [],
+  "prefer_related_applications": false
+}

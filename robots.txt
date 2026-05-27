@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+# Pages applicatives (espace client, admin)
+Disallow: /admin.html
+Disallow: /mein-konto.html
+Disallow: /login.html
+
+# Pages de flux (redirection, tokens)
+Disallow: /verify-email.html
+Disallow: /reset-password.html
+Disallow: /unsubscribe.html
+
+# Sitemap
+Sitemap: https://kreditprofi-deutschland.onrender.com/sitemap.xml

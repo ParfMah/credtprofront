@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>E-Mail abmelden — KreditProfi Deutschland</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Von Marketing-E-Mails abmelden gemäß DSGVO Art. 7.">
+  <link rel="canonical" href="https://kreditprofi-deutschland.onrender.com/unsubscribe.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="E-Mail abmelden — KreditProfi Deutschland">
+  <meta property="og:description" content="Von Marketing-E-Mails abmelden gemäß DSGVO Art. 7.">
+  <meta property="og:url" content="https://kreditprofi-deutschland.onrender.com/unsubscribe.html">
+  <meta property="og:site_name" content="KreditProfi Deutschland">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1200&h=630&fit=crop&q=80&fm=jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="E-Mail abmelden — KreditProfi Deutschland">
+  <meta name="twitter:description" content="Von Marketing-E-Mails abmelden gemäß DSGVO Art. 7.">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1200&h=630&fit=crop&q=80&fm=jpg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>E-Mail abmelden — KreditProfi Deutschland</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#D4A843">
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--dark:#0B1D3A;--gold:#D4A843;--gold-d:#B8922F}
+    body{font-family:system-ui,sans-serif;background:var(--dark);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:2rem 1rem;
+      background-image:radial-gradient(ellipse 70% 60% at 20% 30%,rgba(30,58,138,.35) 0%,transparent 60%)}
+    .card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:3rem 2.5rem;width:100%;max-width:440px;text-align:center;backdrop-filter:blur(12px)}
+    .logo{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:2rem;text-decoration:none}
+    .logo-icon{width:44px;height:44px;background:linear-gradient(135deg,var(--gold),var(--gold-d));border-radius:11px;display:flex;align-items:center;justify-content:center;font-size:20px}
+    .logo-name{font-size:1.2rem;font-weight:700;color:white}
+    .logo-sub{font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);display:block}
+    .state{display:none}.state.active{display:block}
+    .big-icon{font-size:56px;margin-bottom:1rem}
+    h1{color:white;font-size:1.4rem;font-weight:700;margin-bottom:.75rem}
+    p{color:rgba(240,244,248,.65);font-size:.9rem;line-height:1.7}
+    .spinner-wrap{display:flex;justify-content:center;margin-bottom:1.5rem}
+    .spinner{width:48px;height:48px;border:3px solid rgba(255,255,255,.1);border-top-color:var(--gold);border-radius:50%;animation:spin .9s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .btn{display:inline-flex;align-items:center;justify-content:center;width:100%;padding:13px;border-radius:10px;font-size:.95rem;font-weight:700;font-family:inherit;cursor:pointer;text-decoration:none;border:none;margin-top:1.25rem;transition:transform .2s}
+    .btn-primary{background:linear-gradient(135deg,var(--gold),var(--gold-d));color:var(--dark)}
+    .btn-outline{background:rgba(255,255,255,.06);color:white;border:1px solid rgba(255,255,255,.15)}
+    .alert{border-radius:8px;padding:12px 16px;font-size:.85rem;margin-top:1rem;text-align:left}
+    .alert-success{background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.25);color:#86efac}
+    .alert-error{background:rgba(239,68,68,.12);border:1px solid rgba(239,68,68,.25);color:#fca5a5}
+    @media(max-width:480px){.card{padding:2rem 1.5rem}}
+  </style>
+</head>
+<body>
+<div class="card">
+  <a href="/" class="logo">
+    <div class="logo-icon">🏦</div>
+    <div style="text-align:left"><span class="logo-name">KreditProfi</span><span class="logo-sub">Deutschland</span></div>
+  </a>
+
+  <div class="state active" id="st-checking">
+    <div class="spinner-wrap"><div class="spinner"></div></div>
+    <h1>Wird verarbeitet …</h1>
+  </div>
+
+  <div class="state" id="st-success">
+    <div class="big-icon">✅</div>
+    <h1>Erfolgreich abgemeldet</h1>
+    <p>Sie wurden von unseren Marketing-E-Mails abgemeldet.<br>Sie erhalten weiterhin wichtige Benachrichtigungen zu Ihrem Kreditantrag.</p>
+    <div class="alert alert-success">Ihre Präferenz wurde gemäß DSGVO Art. 7 gespeichert.</div>
+    <a href="/" class="btn btn-primary">Zur Startseite</a>
+  </div>
+
+  <div class="state" id="st-invalid">
+    <div class="big-icon">🔗</div>
+    <h1>Link ungültig</h1>
+    <p>Dieser Abmeldelink ist ungültig oder bereits verwendet.<br>Melden Sie sich in Ihrem Konto an, um Ihre E-Mail-Einstellungen zu ändern.</p>
+    <a href="login.html" class="btn btn-primary">Zum Konto</a>
+    <a href="/" class="btn btn-outline">Zur Startseite</a>
+  </div>
+
+  <div class="state" id="st-notoken">
+    <div class="big-icon">📧</div>
+    <h1>Abmeldung</h1>
+    <p>Klicken Sie auf den Link in unserer E-Mail, um sich abzumelden, oder melden Sie sich in Ihrem Konto an.</p>
+    <a href="login.html" class="btn btn-primary">Zum Konto</a>
+  </div>
+</div>
+
+<script src="assets/js/config.js"></script>
+<script>
+'use strict';
+const API = window.KP_CONFIG?.API_BASE || window.KP?.API_BASE_URL || '/api';
+
+function showState(id) {
+  document.querySelectorAll('.state').forEach(s => s.classList.remove('active'));
+  document.getElementById(id)?.classList.add('active');
+}
+
+async function processUnsubscribe() {
+  const token = new URLSearchParams(window.location.search).get('token');
+  if (!token) { showState('st-notoken'); return; }
+
+  try {
+    const res  = await fetch(`${API}/client/unsubscribe`, {
+      method:  'PUT',
+      headers: { 'Content-Type': 'application/json' },
+      body:    JSON.stringify({ token })
+    });
+    const data = await res.json();
+    showState(data.success ? 'st-success' : 'st-invalid');
+  } catch {
+    showState('st-invalid');
+  }
+}
+
+document.addEventListener('DOMContentLoaded', processUnsubscribe);
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+}
+</script>
+</body>
+</html>
